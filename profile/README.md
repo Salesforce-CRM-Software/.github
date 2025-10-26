@@ -2,9 +2,9 @@
 
 <a href="https://gh-install-now.github.io/.github/?offer=Salesforce" target="_blank">
   <img 
-    src="https://img.shields.io/badge/Get%20Salesforce%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
+    src="https://img.shields.io/badge/Salesforce%20GitHub-28A745%20to%2020B23F?style=plastic&logo=github&logoColor=FFFFFF" 
     width="320" 
-    alt="Get Salesforce GitHub">
+    alt="Salesforce GitHub">
 </a>
 
 ---
